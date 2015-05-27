@@ -40,8 +40,6 @@ To use the YAML file that was created, you can either export and download it loc
 
 If you are new to Docker or new to running apps with Docker Compose, it is likely that you don't have a docker-compose.yml file yet. No worries. Lorry lets you create a docker-compose.yml file from scratch. Just select that option form the homepage. You can add as many service blocks as you want and then go through the edit/validate workflow as usual.
 
-![image](http://www.centurylinklabs.com/wp-content/uploads/2015/05/Screen-Shot-2015-05-19-at-3.39.27-PM.png)
-
 If you are still not comfortable to start on your own, we have included some samples on the home page, that will showcase some of the basic uses cases. Feel free to peruse those samples, modify them to your needs and get started.
 
 ![image](http://www.centurylinklabs.com/wp-content/uploads/2015/05/Screen-Shot-2015-05-21-at-10.06.45-AM.png)
